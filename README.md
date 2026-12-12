@@ -1,5 +1,6 @@
 [README-.md](https://github.com/user-attachments/files/35223766/README-.md)
 # KIKO Gesture Control
+![demo](demo.png)
 
 Control selected computer actions using hand gestures detected by your webcam.
 
