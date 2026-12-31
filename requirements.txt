@@ -1,4 +1,7 @@
-mediapipe
-opencv-python
-numpy
-pyautogui
+# A set of versions that install and run together on Windows, Python 3.9 - 3.12.
+# MediaPipe already installs opencv-contrib-python, which provides the cv2 module
+# this script imports. Do not also install opencv-python: both packages own cv2
+# and having both installed breaks the import.
+mediapipe==0.10.21
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
